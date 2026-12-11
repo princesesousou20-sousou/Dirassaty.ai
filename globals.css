@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #050506;          /* 60% black */
+  --color-steel: #26272c;        /* 30% dark silver */
+  --color-steel-light: #a9abb2;  /* secondary text, 8:1 on ink */
+  --color-gold: #c6a15b;         /* 10% muted metallic gold */
+  --color-gold-deep: #a5864b;
+  --font-sans: var(--font-arabic), system-ui, sans-serif;
+}
+
+@layer base {
+  body { background: var(--color-ink); color: #ecebe8; }
+  :focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+}
+
+@layer components {
+  .glass {
+    background: rgb(12 12 15 / 0.62);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgb(255 255 255 / 0.07);
+    border-radius: 1rem;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 0.35);
+  }
+}
