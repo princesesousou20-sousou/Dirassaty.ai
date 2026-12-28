@@ -1,0 +1,57 @@
+{
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com; font-src 'self' data:; connect-src 'self' https://*.supabase.co; frame-src https://www.youtube-nocookie.com; manifest-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests; script-src 'self' 'sha256-gemuevObKQNOMf9wJavVu0aqfoZV9ORfG9URAr0be/0=' 'sha256-lQNf4u6MY2b6J6H9OijCWwLLU5PtkubagK2Vgyl8WsM=' 'sha256-EXx9Mev0OCSRujZrqVThGKkO1AbMOdNtLjNach70EC8=' 'sha256-RM2GVKfqnxzkTj6vaRhQt0F+m93mlkEKwMnMghI9bCM=' 'sha256-UmuhcUtA2NWBi0GP/5c+4qAlMK+1XVEfGorVrIUCQC8=' 'sha256-0K52tMyc7sQ/ZlPhbLqIzbgTCoG1UbD+fb2hY72is3o=' 'sha256-MAj/oWfXDEvflXJ/8EA0RiNTQI4gxGQXEgdl0g74UlE=' 'sha256-OwMCo5KcZgnUBdhCZMQMbtKSleJ7c5NDaLeUrTah0/A='; style-src-elem 'self' 'sha256-iTvx6c9cstvvANXiQ8J5R1YhyRxzrEo16NJsh8whQ6g=' 'sha256-qmJP9yu6EBtT1xzg785N8R42w6GQ5UPK6D62U5FRcqo=' 'sha256-klQ+LHsdBPAFdsCH9bl82y7Ly0dgEeJBNg/ZT/j8P1k=' 'sha256-pYrGSsqI50gyfMBpOmK+K1BstLA6DQdLt5jMQF8N2wI=' 'sha256-C2p0KOnPuCOfK67SVn+vskk7ZxHZnJNH76EWZ2HzfgQ=' 'sha256-R2j/CZ5jUL2Dzsitm5BTDuTlaZPEnDRusUgKP0+DlXU='; style-src-attr 'unsafe-inline'"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "same-origin"
+        }
+      ]
+    },
+    {
+      "source": "/(bg.jpg|logo.jpg|pdf.min.mjs|pdf.worker.min.mjs|supabase.js)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/(supabase|scripts)/:path*",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
+}
