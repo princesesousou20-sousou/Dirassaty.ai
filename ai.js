@@ -1,3 +1,4 @@
+api/ai.js
 const MAX_BODY = 3_000_000, MAX_IMG = 900_000, PREFIX = 'data:image/jpeg;base64,';
 const fail = (res, status, error) => res.status(status).json({ error });
 
