@@ -1,4 +1,4 @@
-// لا يُرسل إلى المتصفح إلا رابط Supabase ومفتاحه العام
+api/config.js// لا يُرسل إلى المتصفح إلا رابط Supabase ومفتاحه العام
 function isPublic(key) {
   if (/^sb_publishable_[\w-]+$/.test(key)) return true;
   try { return JSON.parse(Buffer.from(key.split('.')[1], 'base64url')).role === 'anon'; } catch { return false; }
